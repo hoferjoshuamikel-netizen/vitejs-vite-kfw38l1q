@@ -344,7 +344,7 @@ export default function App() {
       <div className="mx-auto max-w-7xl">
         <header className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <h1 className="text-3xl font-bold">Parts lifecycle tracker</h1>
+            <h1 className="text-3xl font-bold">John Hewitts tracker app with BOM and product master submission</h1>
             <p className="text-sm text-gray-600">Groups similar parts, shows assembly and group summaries, and ignores NA in progress.</p>
           </div>
           <div className="flex flex-wrap items-center gap-2">
